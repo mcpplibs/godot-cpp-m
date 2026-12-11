@@ -1,3 +1,5 @@
+> **This repository has moved.** It is maintained in [mcpplibs/mwrap](https://github.com/mcpplibs/mwrap/tree/main/modules/godot_cpp) as the `godot_cpp` feature (`import mcpplibs.mwrap.godot_cpp;`). This repository and its published packages stay as they are and get no new releases.
+
 # godot-cpp-m
 
 > godot-cpp 10.0.0 as C++23 modules, preserving godot:: APIs.
