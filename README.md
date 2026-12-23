@@ -1,4 +1,5 @@
-> **This repository has moved.** It is maintained in [mcpplibs/mwrap](https://github.com/mcpplibs/mwrap/tree/main/modules/godot_cpp) as the `godot_cpp` feature (`import mcpplibs.mwrap.godot_cpp;`). This repository and its published packages stay as they are and get no new releases.
+> [!WARNING]
+> This repository has moved to [mcpplibs/mwrap](https://github.com/mcpplibs/mwrap), where [`godot_cpp`](https://github.com/mcpplibs/mwrap/tree/main/modules/godot_cpp) is maintained; it gets no new releases.
 
 # godot-cpp-m
 
